@@ -23,7 +23,7 @@
 },
 
   "on_air_banner": {
-  "enabled": false,
+  "enabled": true,
   "id": "notice_v119_threat_hud_update",
   "badge_text": "NEW v1.1.9 UPDATE",
   "title": "Instant Threat & Counter HUD Live!",
